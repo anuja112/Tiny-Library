@@ -1,4 +1,4 @@
-# 📚 Tiny Library
+# Tiny Library
 
 A small, curated library web app for discovering books. Browse the collection, search by title or author, filter by category, and open a details page for any book.
 
@@ -6,7 +6,7 @@ Built with **Next.js 15**, **React 19**, **TypeScript**, and **Tailwind CSS v4**
 
 ---
 
-## ✨ Features
+## Features
 
 - **Browse all books** in a responsive card grid
 - **Search** by book title or author (powered by URL query params)
@@ -19,7 +19,7 @@ Built with **Next.js 15**, **React 19**, **TypeScript**, and **Tailwind CSS v4**
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Area | Technology |
 | --- | --- |
@@ -36,7 +36,7 @@ Built with **Next.js 15**, **React 19**, **TypeScript**, and **Tailwind CSS v4**
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 tiny-library/
@@ -65,7 +65,7 @@ tiny-library/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -106,7 +106,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
-## 🗺️ Routes
+## Routes
 
 | Route | Description |
 | --- | --- |
@@ -119,7 +119,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Real book cover images instead of the placeholder
 - User accounts with liked or saved books
@@ -129,6 +129,6 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
-## 📄 License
+## License
 
 This project is for learning and portfolio purposes. Add a license of your choice if you plan to share or reuse it.
